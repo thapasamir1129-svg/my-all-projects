@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        const product = [
+
+            {
+                name: "Apple",
+                price: 500,
+                description: "best apple in nepal",
+                image: "data:https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXcIB-W2n5nsWUwzndyiZhc6w1DWkQiiI5fGP0hv9-Ug&s=10"
+            },
+            {
+                name: "banana",
+                price: 700,
+                description: "best banana in nepal",
+                image: "data:https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXcIB-W2n5nsWUwzndyiZhc6w1DWkQiiI5fGP0hv9-Ug&s=10"
+            },
+            {
+                name: "grapes",
+                price: 300,
+                description: "best grapes in nepal",
+                image: "data:https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXcIB-W2n5nsWUwzndyiZhc6w1DWkQiiI5fGP0hv9-Ug&s=10"
+            },
+            {
+                name: "guva",
+                price: 1000,
+                description: "best guva in nepal",
+                image: "data:https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXcIB-W2n5nsWUwzndyiZhc6w1DWkQiiI5fGP0hv9-Ug&s=10"
+            }
+        ]
+
+// shift lye first data lai remove garxa
+        // product.shift()
+        // unshift lye data aagadi add garne kam garxa
+        // product.unshift("orange")
+        // console.log(product)
+        // product ko name matra ligeko
+
+        // let result = product.map(data =>data?.name);
+        // map ko thau ma filter use garda aafu lai chaine k ho tyo filter garnu sakinxa
+
+        // let result = product.filter(data => data?.price < 1000 )
+        // let result = product.filter(data => data?.name == "Apple" )
+        // let result = product.find(data => data?.price >= 200 );
+        // let result = product?.findIndex(data => data?.name == "grapes" );
+        // specific products line array bata
+        // let result = product.slice(1,3 );
+        let result = product.splice(1,3 );
+
+        console.log(result)
+
+        console.log(product)
+
+    </script>
+</body>
+
+</html>

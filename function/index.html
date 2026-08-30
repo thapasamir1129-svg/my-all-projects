@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .login {
+            border: 1px solid;
+            width: 50rem;
+            padding-bottom: 4rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+        }
+
+        h5 {
+            font-size: 5rem;
+            display: flex;
+            justify-content: center;
+
+        }
+
+        .form {
+            display: flex;
+            justify-content: center;
+            font-size: 3rem;
+        }
+
+        input {
+            font-size: 30px;
+            padding: 7px;
+            border-radius: 10px;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <div class="login">
+        <h5>Log in page</h5>
+        <div class="form">
+            <form id="loginform" action="">
+                <label for="username">username</label>
+                <input type="text" id="username" placeholder="username"><br><br>
+                <label for="password">password</label>
+                <input type="password" id="password" placeholder="password"><br><br>
+                <button type="submit">submit</button>
+            </form>
+        </div>
+    </div>
+    username=samirthapa,
+    password=samir123
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+
+
+        // let num1 = 30;
+        // let num2 = 20;
+        // c = num1 + num2;
+
+        // console.log(c)
+
+
+        // function function_name(params){
+        //     return statement
+        // }
+
+        // function addTwoNumber(num1,num2) {
+        //     let c = num1 + num2
+        //     console.log("result:",c)
+
+        // }
+
+
+        // addTwoNumber(30,20)
+
+
+        function userAuth(username, password) {
+            if (username === "samirthapa" && password === "pass123") {
+                console.log("Login successful");
+               
+            } else {
+                console.log("Invalid login");
+                
+            }
+        }
+
+        userAuth("samirthapa", "pass123");
+    </script>
+
+</body>
+
+</html>
